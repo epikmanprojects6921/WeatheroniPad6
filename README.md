@@ -15,7 +15,7 @@ Put the Weather.app Folder on /Applications
 And then Respring your iPad
 The icon should appear if not create an issue at this repository
 # Installation for Widget
-Download The Zip And Extract the Zip.
+Make Sure WeeLoader is installed, Download The Zip And Extract the Zip.
 Grab the WeatherNotifcations.bundle and transfer it onto the iPad
 Put the WeatherNotifcations.bundle Folder on /System/Library/WeeAppPlugins
 And then Respring your iPad twice

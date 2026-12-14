@@ -9,13 +9,13 @@ The iPad must be Jailbreak and have the latest certifcates at tlsroot.litten.ca 
 Install iFile On Cydia or Melder.
 
 # Installation for The Main App
-Download the Zip and extract the zip.
+Download the WeatheroniPad6.tar.gz and extract the File.
 Get the Weather.app and transfer in your iPad.
 Put the Weather.app Folder on /Applications
 And then Respring your iPad
 The icon should appear if not create an issue at this repository
 # Installation for Widget
-Make Sure WeeLoader is installed, Download The Zip And Extract the Zip.
+Make Sure WeeLoader is installed, Download The WeatherWidgetoniPad6.tar.gz And Extract the File.
 Grab the WeatherNotifcations.bundle and transfer it onto the iPad
 Put the WeatherNotifcations.bundle Folder on /System/Library/WeeAppPlugins
 And then Respring your iPad twice
